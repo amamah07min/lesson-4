@@ -99,3 +99,8 @@
     margin-bottom: 10px;
     text-align: right;
 }
+@media (max-width: 600px) {
+    .Container {
+        flex-direction: column;
+    }
+}
